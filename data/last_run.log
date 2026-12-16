@@ -1,10 +1,9 @@
-Bland: failed https://bland.is/solutorg/farartaeki/nyir-notadir-bilar-til-solu/?categoryId=17&sub=1: HTTPSConnectionPool(host='bland.is', port=443): Max retries exceeded with url: /solutorg/farartaeki/nyir-notadir-bilar-til-solu/?categoryId=17&sub=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bland.is', port=443) at 0x72fb34f66060>, 'Connection to bland.is timed out. (connect timeout=30)'))
-Bland: 0 car listings scanned, 0 electric
+Bland: 1242 car listings scanned, 121 electric
 Hekla (new): 152 listings, 104 electric
-Brimborg (new): 197 listings, 197 electric
+Brimborg (new): 200 listings, 200 electric
 ÍSBAND (new): 19 listings, 6 electric
-Brimborg (used): 84 listings, 84 electric
-372 electric cars with year, km and price
-Market fit on 82 listings: value falls 10.1%/yr at 20.000 km/yr (age 0.037/yr, km 0.034/10k km in log price), residual σ 0.12
-206 cars from 2022 on ranked
+Brimborg (used): 83 listings, 83 electric
+486 electric cars with year, km and price
+Market fit on 193 listings: value falls 15.6%/yr at 20.000 km/yr (age 0.082/yr, km 0.044/10k km in log price), residual σ 0.20
+270 cars from 2022 on ranked
 Notify: 0 new cars in the top 10
