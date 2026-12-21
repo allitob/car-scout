@@ -1,9 +1,9 @@
-Bland: 1214 car listings scanned, 117 electric
+Bland: 1212 car listings scanned, 115 electric
 Hekla (new): 147 listings, 102 electric
-Brimborg (new): 202 listings, 202 electric
+Brimborg (new): 205 listings, 205 electric
 ÍSBAND (new): 19 listings, 6 electric
-Brimborg (used): 84 listings, 84 electric
-478 electric cars with year, km and price
-Market fit on 185 listings: value falls 16.5%/yr at 20.000 km/yr (age 0.099/yr, km 0.041/10k km in log price), residual σ 0.20
-262 cars from 2022 on ranked
+Brimborg (used): 80 listings, 80 electric
+476 electric cars with year, km and price
+Market fit on 180 listings: value falls 16.9%/yr at 20.000 km/yr (age 0.102/yr, km 0.041/10k km in log price), residual σ 0.21
+260 cars from 2022 on ranked
 Notify: 0 new cars in the top 10
